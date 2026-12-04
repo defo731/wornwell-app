@@ -4,6 +4,6 @@
 
 - Публикация: публичный репозиторий `defo731/wornwell-app`, GitHub Pages (ветка `main`, корень) → `https://defo731.github.io/wornwell-app/`.
 - URL для App Store Connect: Privacy Policy — `…/privacy.html`, Support — `…/support.html`.
-- Фундстраница QR живёт отдельно: `defo731/wornwell-found` → `https://defo731.github.io/wornwell-found/` (формат QR — в репозитории Worn Well, `WardrobeLabelRegistry.swift`, `docs/luggage-found/tag.js`).
+- Страница находки QR — в этом же репозитории, папка `found/` → `https://defo731.github.io/wornwell-app/found/`. Репозиторий `wornwell-found` больше не используется (формат QR — в репозитории Worn Well, `WardrobeLabelRegistry.swift`, `docs/luggage-found/tag.js`).
 - Перед печатью рабочих бирок перейти на собственный (под)домен для обоих сайтов, затем обновить раздел хостинга в `privacy.html`.
 - При изменении функций приложения (разрешения, сеть, новые данные) — обновить `privacy.html` и дату «Stand / Last updated».

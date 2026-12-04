@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>Found a suitcase?</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="tag.js" defer></script>
+</head>
+<body>
+  <main>
+    <nav aria-label="Languages">
+      <button type="button" lang="en" data-language="en" aria-pressed="true">EN</button>
+      <button type="button" lang="de" data-language="de" aria-pressed="false">DE</button>
+      <button type="button" lang="ru" data-language="ru" aria-pressed="false">RU</button>
+    </nav>
+    <h1 id="heading">Found a suitcase?</h1>
+    <p id="message">Use the contact below to reach its owner.</p>
+    <a id="action" referrerpolicy="no-referrer" hidden></a>
+    <p id="contact"></p>
+    <noscript>JavaScript is required to read the contact from this tag.</noscript>
+    <p id="owner" class="note"></p>
+    <footer><a class="plain" href="../privacy.html">Datenschutz / Privacy</a> · <a class="plain" href="../impressum.html">Impressum</a></footer>
+  </main>
+</body>
+</html>
