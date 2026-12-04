@@ -42,7 +42,14 @@ if (typeof document !== "undefined") {
     const action = document.querySelector("#" + kind + "-action");
     action.textContent = label;
     action.href = href;
-    document.querySelector("#" + kind + "-value").textContent = value;
+    const valueElement = document.querySelector("#" + kind + "-value");
+    const at = value.indexOf("@");
+    if (at > 0) {
+      // Allow a line break before "@" without changing the copied text.
+      valueElement.replaceChildren(value.slice(0, at), document.createElement("wbr"), value.slice(at));
+    } else {
+      valueElement.textContent = value;
+    }
     document.querySelector("#" + kind + "-contact").hidden = false;
   }
 
