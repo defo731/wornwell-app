@@ -18,9 +18,17 @@
       <button type="button" lang="ru" data-language="ru" aria-pressed="false">RU</button>
     </nav>
     <h1 id="heading">Found a suitcase?</h1>
-    <p id="message">Use the contact below to reach its owner.</p>
-    <a id="action" referrerpolicy="no-referrer" hidden></a>
-    <p id="contact"></p>
+    <h2 id="message">Contact the owner</h2>
+    <div class="contacts">
+      <div id="phone-contact" hidden>
+        <a id="phone-action" referrerpolicy="no-referrer"></a>
+        <p id="phone-value" dir="ltr"></p>
+      </div>
+      <div id="email-contact" hidden>
+        <a id="email-action" referrerpolicy="no-referrer"></a>
+        <p id="email-value" dir="ltr"></p>
+      </div>
+    </div>
     <noscript>JavaScript is required to read the contact from this tag.</noscript>
     <p id="owner" class="note"></p>
     <footer><a class="plain" href="../privacy.html">Datenschutz / Privacy</a> · <a class="plain" href="../impressum.html">Impressum</a></footer>
